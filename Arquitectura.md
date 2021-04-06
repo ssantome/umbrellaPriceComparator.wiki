@@ -1,0 +1,1 @@
+Aquí irá la explicación de los diferentes archivos que utiliza el web scraper. Si vemos que es interesante se puede añadir un diagrama
