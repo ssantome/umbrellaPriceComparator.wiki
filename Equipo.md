@@ -1,1 +1,1 @@
-![ProfilePicDefault](https://us.123rf.com/450wm/happyvector071/happyvector0711904/happyvector071190414608/120957993-creative-illustration-of-default-avatar-profile-placeholder-isolated-on-background-art-design-grey-p.jpg?ver=6=50x50)
+![ProfilePicDefault](https://us.123rf.com/450wm/happyvector071/happyvector0711904/happyvector071190414608/120957993-creative-illustration-of-default-avatar-profile-placeholder-isolated-on-background-art-design-grey-p.jpg?ver=6){ width=50% }
