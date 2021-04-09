@@ -1,1 +1,1 @@
-Welcome to the umbrellaPriceComparator wiki!
+Bienvenido a la wiki de umbrellaPriceComparator!
